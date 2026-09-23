@@ -12,6 +12,16 @@ async def download_and_send_media(bot, chat_id, url, media_type):
     ydl_opts = {
         'format' : "best[exp=mp4]' if media_type == 'video' else 'bestaudio[exp=m4a]/best",
         'outtmpl' : f"downloads/%(title)s.{'mp4' if media_type == 'video' else 'm4a'}",
+
+        ydl_opts = {
+    'format': ...,
+    'outtmpl': ...,
+    'extractor_args': {
+        'youtubepot-bgutilhttp': {
+            'base_url': 'http://bgutil-provider:4416'
+        }
+    },
+} #хард щит 
     }
 
     try:
